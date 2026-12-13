@@ -12,6 +12,15 @@
 </p>
 
 <p align="center">
+  <a href="https://yeriksinggalen.github.io/karya-inovasi/tourdev/"><img alt="Coba Versi Online" src="https://img.shields.io/badge/Coba%20Versi%20Online-Buka%20Aplikasi-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <b>Versi online:</b> <a href="https://yeriksinggalen.github.io/karya-inovasi/tourdev/">https://yeriksinggalen.github.io/karya-inovasi/tourdev/</a><br>
+  <sub>Simulasi interaktif di portal Karya Inovasi, dapat dibuka langsung di peramban tanpa instalasi dan tanpa login.</sub>
+</p>
+
+<p align="center">
   <b>Sistem pengembangan produk wisata yang terstruktur dan terukur: analisis pasar, desain pengalaman, paket, keuangan, SOP, uji pasar, hingga review peluncuran.</b>
 </p>
 
